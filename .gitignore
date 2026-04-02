@@ -1,0 +1,43 @@
+# =========================
+# 1. Virtual Environments
+# =========================
+env/
+venv/
+.env
+
+# =========================
+# 2. AI Models & Outputs
+# =========================
+# Ignore downloaded weights so your repo doesn't exceed GitHub's size limits
+*.pt
+*.tflite
+*.onnx
+
+# Ultralytics automatically creates a 'runs' folder to save test images. Ignore it!
+runs/
+
+# =========================
+# 3. Media & Test Files
+# =========================
+# Prevent accidentally uploading heavy test videos or screenshots
+*.mp4
+*.avi
+*.mkv
+*.jpg
+*.jpeg
+*.png
+
+# =========================
+# 4. Python Artifacts
+# =========================
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# 5. IDE & OS Junk Files
+# =========================
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
