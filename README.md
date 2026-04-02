@@ -19,11 +19,14 @@ An edge-optimized Computer Vision system designed for the Raspberry Pi 5. This A
    git clone [https://github.com/shaikhghost/ADAS_Project.git](https://github.com/shaikhghost/ADAS_Project.git)
    cd ADAS_Project
 2. **Create a virtual environment (Required for Pi OS Bookworm):**
+   ```bash
     python -m venv env
     source env/bin/activate
 3. **Install dependencies:**
+   ```bash
     pip install -r requirements.txt
 4. **Run the system:**
+   ```bash
     python final_adas.py
 
 🧠 System Architecture
